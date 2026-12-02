@@ -1,0 +1,111 @@
+index.html
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HelsepaNett – Helse, trening og livsstil</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #34483c;
+  background: #f8f8f3;
+}
+header {
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+}
+.logo { font-size: 27px; font-weight: bold; }
+nav a {
+  margin-left: 20px;
+  color: #34483c;
+  text-decoration: none;
+}
+.hero {
+  padding: 100px 8%;
+  text-align: center;
+  background: #e8ede3;
+}
+.hero h1 { font-size: 48px; }
+.hero p { font-size: 19px; line-height: 1.7; }
+.button {
+  display: inline-block;
+  background: #526b57;
+  color: white;
+  padding: 15px 28px;
+  border-radius: 5px;
+  text-decoration: none;
+  margin-top: 20px;
+}
+section { padding: 65px 8%; text-align: center; }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 25px;
+}
+.card {
+  background: white;
+  padding: 35px 25px;
+  border-radius: 12px;
+}
+footer {
+  padding: 30px;
+  text-align: center;
+  background: #34483c;
+  color: white;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">HelsepaNett</div>
+  <nav>
+    <a href="#helse">Helse</a>
+    <a href="#trening">Trening</a>
+    <a href="#butikk">Butikk</a>
+    <a href="#kontakt">Kontakt</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Helse starter med gode valg.</h1>
+  <p>Kunnskap, bevegelse og gode vaner
+  for en sterkere og sunnere hverdag.</p>
+  <a class="button" href="#helse">Utforsk HelsepaNett</a>
+</div>
+
+<section id="helse">
+  <h2>Helse og livsstil</h2>
+  <p>Få inspirasjon og kunnskap om ernæring,
+  helse, livsstil og gode hverdagsvaner.</p>
+</section>
+
+<section id="trening">
+  <h2>Trening og bevegelse</h2>
+  <p>Oppdag treningsprogrammer, kettlebell,
+  online trening og personlig veiledning.</p>
+</section>
+
+<section id="butikk">
+  <h2>Nettbutikk</h2>
+  <p>Produkter innen helse, trening og
+  naturlig livsstil.</p>
+</section>
+
+<section id="kontakt">
+  <h2>Kontakt oss</h2>
+  <p>Ta kontakt for spørsmål og samarbeid.</p>
+</section>
+
+<footer>
+  © 2026 HelsepaNett
+</footer>
+
+</body>
+</html>
